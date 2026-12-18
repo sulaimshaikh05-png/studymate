@@ -1,0 +1,31 @@
+﻿streamlit==1.46.1
+
+langchain==0.3.26
+langchain-core==0.3.68
+langchain-community==0.3.27
+langchain-text-splitters==0.3.8
+langchain-groq==0.3.6
+langchain-openai==0.3.27
+langgraph==0.5.3
+
+# chromadb 0.4.x needs chroma-hnswlib, which has no Windows/Python 3.12 wheel;
+# 1.5.9 is pure-wheel and API compatible with the code in rag/vector_store.py.
+chromadb==1.5.9
+numpy==1.26.4
+# pyarrow >= 18 requires NumPy 2.x; StudyMate pins NumPy 1.26.
+pyarrow==17.0.0
+sentence-transformers==5.0.0
+
+# ChromaDB needs a newer SQLite than some Linux hosts (e.g. Streamlit Cloud) ship
+pysqlite3-binary==0.5.4; sys_platform == "linux"
+
+pymupdf==1.26.3
+pypdf==5.8.0
+python-docx==1.1.2
+python-pptx==1.0.2
+python-dotenv==1.1.1
+
+tiktoken==0.9.0
+openai==1.93.0
+
+pytest==8.4.1

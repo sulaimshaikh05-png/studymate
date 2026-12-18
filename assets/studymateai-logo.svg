@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" width="240" height="52" role="img" aria-label="studymateai logo">
+  <defs>
+    <linearGradient id="smMarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="smAiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="smGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="smShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#3B82F6" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Brand Icon Mark (squircle) -->
+  <g filter="url(#smShadow)">
+    <rect x="4" y="4" width="44" height="44" rx="13" fill="url(#smMarkGrad)"/>
+    <rect x="5" y="5" width="42" height="20" rx="12" fill="url(#smGloss)"/>
+    <!-- Stylized Open Book -->
+    <path d="M14.5 19.5C14.5 18.2 15.6 17.2 17 17.4C20.2 17.8 23.2 19 25.4 20.6V35.2C23.1 33.6 20.1 32.5 16.8 32.1C15.5 31.9 14.5 30.8 14.5 29.5V19.5Z" fill="#FFFFFF" fill-opacity="0.96"/>
+    <path d="M37.5 19.5C37.5 18.2 36.4 17.2 35 17.4C31.8 17.8 28.8 19 26.6 20.6V35.2C28.9 33.6 31.9 32.5 35.2 32.1C36.5 31.9 37.5 30.8 37.5 29.5V19.5Z" fill="#FFFFFF" fill-opacity="0.82"/>
+    <!-- Center Spine Highlight -->
+    <rect x="25.25" y="20.4" width="1.5" height="14.9" rx="0.75" fill="#4F46E5" fill-opacity="0.35"/>
+    <!-- Rising AI Spark Star -->
+    <path d="M26 8.2L27.3 12.1L31.2 13.4L27.3 14.7L26 18.6L24.7 14.7L20.8 13.4L24.7 12.1L26 8.2Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Brand Wordmark: studymateai -->
+  <text x="59" y="32" font-family="Plus Jakarta Sans, Segoe UI, Inter, system-ui, sans-serif" font-size="22.5" font-weight="800" letter-spacing="-0.65" fill="#0F172A">studymate<tspan fill="url(#smAiGrad)">ai</tspan></text>
+
+  <!-- Subtle Tagline -->
+  <text x="60" y="44" font-family="Plus Jakarta Sans, Segoe UI, Inter, system-ui, sans-serif" font-size="8.6" font-weight="600" letter-spacing="1.45" fill="#64748B">LEARNING STUDIO</text>
+</svg>

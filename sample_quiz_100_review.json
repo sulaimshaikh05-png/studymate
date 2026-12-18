@@ -1,0 +1,713 @@
+{
+  "questions": [
+    {
+      "question_number": 1,
+      "status": "Correct",
+      "your_answer": "A. Green plants, algae, and some bacteria",
+      "correct_answer": "A. Green plants, algae, and some bacteria",
+      "explanation": "Correct! Photosynthesis is not exclusive to plants; certain algae and some bacteria (like cyanobacteria) also possess the machinery needed to convert light energy into chemical energy."
+    },
+    {
+      "question_number": 2,
+      "status": "Correct",
+      "your_answer": "B. In the chloroplasts",
+      "correct_answer": "B. In the chloroplasts",
+      "explanation": "Correct! Chloroplasts are the specialized organelle found in plant cells where light energy is captured and transformed into chemical energy."
+    },
+    {
+      "question_number": 3,
+      "status": "Correct",
+      "your_answer": "C. 6 CO2 + 6 H2O + light energy -> C6H12O6 + 6 O2",
+      "correct_answer": "C. 6 CO2 + 6 H2O + light energy -> C6H12O6 + 6 O2",
+      "explanation": "Correct! Carbon dioxide and water, in the presence of light energy, are transformed into glucose (sugar) and oxygen gas."
+    },
+    {
+      "question_number": 4,
+      "status": "Correct",
+      "your_answer": "D. In the thylakoid membranes",
+      "correct_answer": "D. In the thylakoid membranes",
+      "explanation": "Correct! The light-dependent reactions take place inside the chloroplast on the internal thylakoid membranes, where chlorophyll is embedded."
+    },
+    {
+      "question_number": 5,
+      "status": "Correct",
+      "your_answer": "A. Chlorophyll",
+      "correct_answer": "A. Chlorophyll",
+      "explanation": "Correct! Chlorophyll is the green pigment responsible for absorbing the light energy required to kickstart the light-dependent reactions."
+    },
+    {
+      "question_number": 6,
+      "status": "Correct",
+      "your_answer": "A. Photolysis",
+      "correct_answer": "A. Photolysis",
+      "explanation": "Correct! 'Photo' means light and 'lysis' means splitting. During photolysis, water molecules are split using light energy, which releases oxygen as a by-product."
+    },
+    {
+      "question_number": 7,
+      "status": "Correct",
+      "your_answer": "B. ATP and NADPH",
+      "correct_answer": "B. ATP and NADPH",
+      "explanation": "Correct! The light-dependent reactions produce ATP and NADPH, which carry stored chemical energy and electrons to the next stage of photosynthesis."
+    },
+    {
+      "question_number": 8,
+      "status": "Correct",
+      "your_answer": "B. The Calvin cycle",
+      "correct_answer": "B. The Calvin cycle",
+      "explanation": "Correct! The light-independent reactions are commonly referred to as the Calvin cycle."
+    },
+    {
+      "question_number": 9,
+      "status": "Correct",
+      "your_answer": "A. Stroma",
+      "correct_answer": "A. Stroma",
+      "explanation": "Correct! The stroma is the fluid-filled space outside the thylakoids where the Calvin cycle takes place."
+    },
+    {
+      "question_number": 10,
+      "status": "Correct",
+      "your_answer": "C. Fixing carbon dioxide into glucose",
+      "correct_answer": "C. Fixing carbon dioxide into glucose",
+      "explanation": "Correct! The Calvin cycle uses the ATP and NADPH from the light-dependent reactions to fix carbon dioxide into organic sugar molecules like glucose."
+    },
+    {
+      "question_number": 11,
+      "status": "Correct",
+      "your_answer": "A. Light intensity, carbon dioxide concentration, and temperature",
+      "correct_answer": "A. Light intensity, carbon dioxide concentration, and temperature",
+      "explanation": "Correct! These three environmental factors directly influence how fast a plant can perform photosynthesis."
+    },
+    {
+      "question_number": 12,
+      "status": "Correct",
+      "your_answer": "C. They denature the enzymes that control the Calvin cycle.",
+      "correct_answer": "C. They denature the enzymes that control the Calvin cycle.",
+      "explanation": "Correct! Excessively high temperatures change the shape of (denature) the proteins and enzymes responsible for catalyzing the reactions of the Calvin cycle, slowing or stopping photosynthesis."
+    },
+    {
+      "question_number": 13,
+      "status": "Correct",
+      "your_answer": "B. To release energy from glucose",
+      "correct_answer": "B. To release energy from glucose",
+      "explanation": "Correct! Cellular respiration breaks down glucose to release the chemical energy needed by cells to perform vital functions."
+    },
+    {
+      "question_number": 14,
+      "status": "Correct",
+      "your_answer": "C. The cytoplasm and mitochondria",
+      "correct_answer": "C. The cytoplasm and mitochondria",
+      "explanation": "Correct! Aerobic respiration begins in the cytoplasm (during glycolysis) and continues inside the mitochondria (Krebs cycle and oxidative phosphorylation)."
+    },
+    {
+      "question_number": 15,
+      "status": "Correct",
+      "your_answer": "B. Glycolysis, Krebs cycle, and oxidative phosphorylation",
+      "correct_answer": "B. Glycolysis, Krebs cycle, and oxidative phosphorylation",
+      "explanation": "Correct! This is the precise chronological sequence of the three main stages of aerobic respiration."
+    },
+    {
+      "question_number": 16,
+      "status": "Correct",
+      "your_answer": "C. Cytoplasm; net gain of 2 ATP",
+      "correct_answer": "C. Cytoplasm; net gain of 2 ATP",
+      "explanation": "Correct! Glycolysis occurs in the cell cytoplasm and splits one glucose molecule into two pyruvates, yielding a net gain of 2 ATP."
+    },
+    {
+      "question_number": 17,
+      "status": "Correct",
+      "your_answer": "B. NADH, FADH2, and small amounts of ATP",
+      "correct_answer": "B. NADH, FADH2, and small amounts of ATP",
+      "explanation": "Correct! The Krebs cycle breaks down acetyl-CoA to produce electron carriers (NADH and FADH2), carbon dioxide, and a small amount of ATP."
+    },
+    {
+      "question_number": 18,
+      "status": "Correct",
+      "your_answer": "A. Inner mitochondrial membrane; uses the electron transport chain to produce most of the ATP",
+      "correct_answer": "A. Inner mitochondrial membrane; uses the electron transport chain to produce most of the ATP",
+      "explanation": "Correct! Oxidative phosphorylation happens along the inner mitochondrial membrane and generates the vast majority of ATP for the cell using the electron transport chain."
+    },
+    {
+      "question_number": 19,
+      "status": "Correct",
+      "your_answer": "B. Oxygen; water is formed",
+      "correct_answer": "B. Oxygen; water is formed",
+      "explanation": "Correct! Oxygen accepts electrons at the end of the electron transport chain and combines with hydrogen ions to form water as a by-product."
+    },
+    {
+      "question_number": 20,
+      "status": "Correct",
+      "your_answer": "B. Anaerobic respiration occurs without oxygen.",
+      "correct_answer": "B. Anaerobic respiration occurs without oxygen.",
+      "explanation": "Correct! 'Anaerobic' means 'without air,' meaning this type of respiration functions in the absence of oxygen."
+    },
+    {
+      "question_number": 21,
+      "status": "Correct",
+      "your_answer": "C. Lactic acid",
+      "correct_answer": "C. Lactic acid",
+      "explanation": "Correct! When human muscle cells lack sufficient oxygen during intense exercise, they undergo lactic acid fermentation, converting pyruvate into lactic acid."
+    },
+    {
+      "question_number": 22,
+      "status": "Correct",
+      "your_answer": "A. Ethanol and carbon dioxide",
+      "correct_answer": "A. Ethanol and carbon dioxide",
+      "explanation": "Correct! Yeast undergoes alcoholic fermentation in the absence of oxygen, converting pyruvate into alcohol (ethanol) and carbon dioxide."
+    },
+    {
+      "question_number": 23,
+      "status": "Correct",
+      "your_answer": "A. Photosynthesis stores energy in glucose and releases oxygen, while aerobic respiration breaks down glucose and releases energy, carbon dioxide, and water.",
+      "correct_answer": "A. Photosynthesis stores energy in glucose and releases oxygen, while aerobic respiration breaks down glucose and releases energy, carbon dioxide, and water.",
+      "explanation": "Correct! The products of photosynthesis (glucose and oxygen) serve as the reactants for cellular respiration, and vice versa, making them complementary cycles."
+    },
+    {
+      "question_number": 24,
+      "status": "Correct",
+      "your_answer": "B. Stomata",
+      "correct_answer": "B. Stomata",
+      "explanation": "Correct! Stomata are microscopic pores on plant leaves that open and close to allow gas exchange (carbon dioxide in, oxygen out)."
+    },
+    {
+      "question_number": 25,
+      "status": "Correct",
+      "your_answer": "B. Both depend on enzyme activity.",
+      "correct_answer": "B. Both depend on enzyme activity.",
+      "explanation": "Correct! Both metabolic pathways rely heavily on specialized protein enzymes to catalyze and control their complex chemical reactions."
+    },
+    {
+      "question_number": 26,
+      "status": "Correct",
+      "your_answer": "B. Absorbing light energy",
+      "correct_answer": "B. Absorbing light energy",
+      "explanation": "Correct! Chlorophyll acts as a pigment that captures light energy to initiate the light-dependent reactions of photosynthesis."
+    },
+    {
+      "question_number": 27,
+      "status": "Correct",
+      "your_answer": "C. Water",
+      "correct_answer": "C. Water",
+      "explanation": "Correct! Photolysis is the process where light energy is used to split water molecules into oxygen, protons, and electrons."
+    },
+    {
+      "question_number": 28,
+      "status": "Correct",
+      "your_answer": "A. ATP and NADPH",
+      "correct_answer": "A. ATP and NADPH",
+      "explanation": "Correct! These two molecules are produced in the light-dependent reactions and provide the necessary chemical energy and reducing power to drive the Calvin cycle."
+    },
+    {
+      "question_number": 29,
+      "status": "Correct",
+      "your_answer": "C. It remains constant",
+      "correct_answer": "C. It remains constant",
+      "explanation": "Correct! Once a limiting factor (like CO2 or temperature) restricts the process, increasing light intensity will no longer boost the rate of photosynthesis."
+    },
+    {
+      "question_number": 30,
+      "status": "Correct",
+      "your_answer": "B. They catalyze the fixation of carbon dioxide",
+      "correct_answer": "B. They catalyze the fixation of carbon dioxide",
+      "explanation": "Correct! Enzymes like RuBisCO are essential for speeding up the chemical reactions that incorporate carbon dioxide into organic molecules."
+    },
+    {
+      "question_number": 31,
+      "status": "Correct",
+      "your_answer": "C. Pyruvate",
+      "correct_answer": "C. Pyruvate",
+      "explanation": "Correct! Glycolysis breaks down glucose into two molecules of pyruvate, which then move into the mitochondria for further processing."
+    },
+    {
+      "question_number": 32,
+      "status": "Correct",
+      "your_answer": "D. Mitochondrial matrix",
+      "correct_answer": "D. Mitochondrial matrix",
+      "explanation": "Correct! The Krebs cycle takes place in the innermost compartment of the mitochondria, known as the matrix."
+    },
+    {
+      "question_number": 33,
+      "status": "Correct",
+      "your_answer": "B. To generate the majority of ATP",
+      "correct_answer": "B. To generate the majority of ATP",
+      "explanation": "Correct! The electron transport chain uses energy from electrons to create a proton gradient that powers the synthesis of most of the cell's ATP."
+    },
+    {
+      "question_number": 34,
+      "status": "Correct",
+      "your_answer": "C. Oxygen",
+      "correct_answer": "C. Oxygen",
+      "explanation": "Correct! Oxygen acts as the final electron acceptor at the end of the chain, combining with protons to form water."
+    },
+    {
+      "question_number": 35,
+      "status": "Correct",
+      "your_answer": "B. Accumulation of lactic acid",
+      "correct_answer": "B. Accumulation of lactic acid",
+      "explanation": "Correct! When oxygen is scarce, muscles switch to anaerobic respiration, which produces lactic acid as a by-product."
+    },
+    {
+      "question_number": 36,
+      "status": "Correct",
+      "your_answer": "C. Carbon dioxide",
+      "correct_answer": "C. Carbon dioxide",
+      "explanation": "Correct! Yeast fermentation releases carbon dioxide gas, which causes dough to rise during the baking process."
+    },
+    {
+      "question_number": 37,
+      "status": "Correct",
+      "your_answer": "C. Produced in photosynthesis, consumed in respiration",
+      "correct_answer": "C. Produced in photosynthesis, consumed in respiration",
+      "explanation": "Correct! Photosynthesis creates glucose as a food source, while aerobic respiration breaks it down to release energy."
+    },
+    {
+      "question_number": 38,
+      "status": "Correct",
+      "your_answer": "A. 2 ATP",
+      "correct_answer": "A. 2 ATP",
+      "explanation": "Correct! While 4 ATP are produced, 2 are consumed, resulting in a net gain of 2 ATP during glycolysis."
+    },
+    {
+      "question_number": 39,
+      "status": "Correct",
+      "your_answer": "B. NADH and FADH2",
+      "correct_answer": "B. NADH and FADH2",
+      "explanation": "Correct! These electron carriers are loaded with high-energy electrons during the Krebs cycle and deliver them to the electron transport chain."
+    },
+    {
+      "question_number": 40,
+      "status": "Correct",
+      "your_answer": "C. Water",
+      "correct_answer": "C. Water",
+      "explanation": "Correct! Water is formed when oxygen accepts electrons and combines with hydrogen ions at the end of the electron transport chain."
+    },
+    {
+      "question_number": 41,
+      "status": "Correct",
+      "your_answer": "D. Oxygen concentration",
+      "correct_answer": "D. Oxygen concentration",
+      "explanation": "Correct! Oxygen is a product of photosynthesis, not a limiting factor for the rate of the process."
+    },
+    {
+      "question_number": 42,
+      "status": "Correct",
+      "your_answer": "B. It is the site of the Calvin cycle",
+      "correct_answer": "B. It is the site of the Calvin cycle",
+      "explanation": "Correct! The stroma is the fluid-filled space inside the chloroplast where the light-independent reactions (Calvin cycle) occur."
+    },
+    {
+      "question_number": 43,
+      "status": "Correct",
+      "your_answer": "B. Aerobic yields more ATP",
+      "correct_answer": "B. Aerobic yields more ATP",
+      "explanation": "Correct! Aerobic respiration is much more efficient, producing significantly more ATP per glucose molecule than anaerobic respiration."
+    },
+    {
+      "question_number": 44,
+      "status": "Correct",
+      "your_answer": "C. Aerobic respiration",
+      "correct_answer": "C. Aerobic respiration",
+      "explanation": "Correct! Aerobic respiration requires oxygen to function as the final electron acceptor."
+    },
+    {
+      "question_number": 45,
+      "status": "Correct",
+      "your_answer": "B. To exchange gases with the environment",
+      "correct_answer": "B. To exchange gases with the environment",
+      "explanation": "Correct! Stomata are small openings that allow carbon dioxide to enter and oxygen/water vapor to exit the leaf."
+    },
+    {
+      "question_number": 46,
+      "status": "Correct",
+      "your_answer": "B. Enzymes become denatured",
+      "correct_answer": "B. Enzymes become denatured",
+      "explanation": "Correct! High temperatures change the shape of enzymes, making them unable to function, which slows down photosynthesis."
+    },
+    {
+      "question_number": 47,
+      "status": "Correct",
+      "your_answer": "C. Cytoplasm",
+      "correct_answer": "C. Cytoplasm",
+      "explanation": "Correct! Glycolysis is the initial stage of respiration and occurs in the cytoplasm of the cell."
+    },
+    {
+      "question_number": 48,
+      "status": "Correct",
+      "your_answer": "B. Glucose",
+      "correct_answer": "B. Glucose",
+      "explanation": "Correct! Glucose is the primary sugar produced by photosynthesis, serving as a stable energy storage molecule."
+    },
+    {
+      "question_number": 49,
+      "status": "Correct",
+      "your_answer": "B. To produce ATP",
+      "correct_answer": "B. To produce ATP",
+      "explanation": "Correct! The main goal of the electron transport chain is to generate a large amount of ATP through oxidative phosphorylation."
+    },
+    {
+      "question_number": 50,
+      "status": "Correct",
+      "your_answer": "C. Carbon dioxide",
+      "correct_answer": "C. Carbon dioxide",
+      "explanation": "Correct! Both yeast fermentation and aerobic respiration produce carbon dioxide as a by-product."
+    },
+    {
+      "question_number": 51,
+      "status": "Correct",
+      "your_answer": "B. Water",
+      "correct_answer": "B. Water",
+      "explanation": "Water acts as the primary electron donor in light-dependent reactions, splitting to release oxygen, protons, and electrons."
+    },
+    {
+      "question_number": 52,
+      "status": "Correct",
+      "your_answer": "C. To house chlorophyll and facilitate light-dependent reactions",
+      "correct_answer": "C. To house chlorophyll and facilitate light-dependent reactions",
+      "explanation": "Thylakoid membranes contain chlorophyll, which captures light energy to drive the light-dependent reactions of photosynthesis."
+    },
+    {
+      "question_number": 53,
+      "status": "Correct",
+      "your_answer": "B. They are consumed to fix carbon dioxide",
+      "correct_answer": "B. They are consumed to fix carbon dioxide",
+      "explanation": "ATP and NADPH produced during the light-dependent reactions are consumed in the Calvin cycle to convert carbon dioxide into sugars."
+    },
+    {
+      "question_number": 54,
+      "status": "Correct",
+      "your_answer": "C. It decreases due to enzyme denaturation",
+      "correct_answer": "C. It decreases due to enzyme denaturation",
+      "explanation": "High temperatures disrupt the delicate 3D structure of photosynthetic enzymes, causing them to denature and slow down the reaction rate."
+    },
+    {
+      "question_number": 55,
+      "status": "Correct",
+      "your_answer": "C. Oxidative phosphorylation",
+      "correct_answer": "C. Oxidative phosphorylation",
+      "explanation": "Oxidative phosphorylation, which includes the electron transport chain and chemiosmosis, produces the vast majority of ATP during aerobic respiration."
+    },
+    {
+      "question_number": 56,
+      "status": "Correct",
+      "your_answer": "D. Mitochondrial matrix",
+      "correct_answer": "D. Mitochondrial matrix",
+      "explanation": "The Krebs cycle (or citric acid cycle) takes place inside the fluid-filled mitochondrial matrix."
+    },
+    {
+      "question_number": 57,
+      "status": "Correct",
+      "your_answer": "B. 2 ATP",
+      "correct_answer": "B. 2 ATP",
+      "explanation": "Glycolysis consumes 2 ATP to start the process but generates 4 ATP, resulting in a net yield of 2 ATP per glucose molecule."
+    },
+    {
+      "question_number": 58,
+      "status": "Correct",
+      "your_answer": "C. To carry electrons to the electron transport chain",
+      "correct_answer": "C. To carry electrons to the electron transport chain",
+      "explanation": "NADH and FADH2 act as high-energy electron carriers, shuttling electrons from earlier stages of respiration to the electron transport chain."
+    },
+    {
+      "question_number": 59,
+      "status": "Correct",
+      "your_answer": "B. Lactic acid",
+      "correct_answer": "B. Lactic acid",
+      "explanation": "When oxygen is scarce in human muscle cells, pyruvate undergoes lactic acid fermentation to regenerate NAD+ for glycolysis."
+    },
+    {
+      "question_number": 60,
+      "status": "Correct",
+      "your_answer": "C. Carbon dioxide",
+      "correct_answer": "C. Carbon dioxide",
+      "explanation": "In baking, yeast fermentation produces carbon dioxide gas, which gets trapped in dough and causes bread to rise."
+    },
+    {
+      "question_number": 61,
+      "status": "Correct",
+      "your_answer": "C. It is a product in photosynthesis and a reactant in respiration",
+      "correct_answer": "C. It is a product in photosynthesis and a reactant in respiration",
+      "explanation": "Photosynthesis releases oxygen as a by-product, whereas aerobic respiration uses oxygen as a reactant to accept electrons at the end of the electron transport chain."
+    },
+    {
+      "question_number": 62,
+      "status": "Correct",
+      "your_answer": "C. Enzyme activity",
+      "correct_answer": "C. Enzyme activity",
+      "explanation": "Both metabolic pathways rely heavily on specialized enzymes to catalyze their complex series of chemical reactions."
+    },
+    {
+      "question_number": 63,
+      "status": "Correct",
+      "your_answer": "B. To produce ATP using electron energy",
+      "correct_answer": "B. To produce ATP using electron energy",
+      "explanation": "The electron transport chain uses energy from electrons to pump protons and drive ATP synthesis via ATP synthase."
+    },
+    {
+      "question_number": 64,
+      "status": "Correct",
+      "your_answer": "B. Accumulation of lactic acid",
+      "correct_answer": "B. Accumulation of lactic acid",
+      "explanation": "Oxygen debt forces muscles to rely on anaerobic fermentation, leading to a buildup of lactic acid that causes fatigue and soreness."
+    },
+    {
+      "question_number": 65,
+      "status": "Correct",
+      "your_answer": "C. Water",
+      "correct_answer": "C. Water",
+      "explanation": "At the end of the electron transport chain, low-energy electrons combine with protons and oxygen to form water as a safe final product."
+    },
+    {
+      "question_number": 66,
+      "status": "Correct",
+      "your_answer": "C. Stroma",
+      "correct_answer": "C. Stroma",
+      "explanation": "The Calvin cycle takes place in the stroma, which is the fluid-filled space surrounding the thylakoid membranes inside a chloroplast."
+    },
+    {
+      "question_number": 67,
+      "status": "Correct",
+      "your_answer": "C. ATP",
+      "correct_answer": "C. ATP",
+      "explanation": "Both aerobic respiration and yeast fermentation are cellular processes designed to extract usable cellular energy in the form of ATP."
+    },
+    {
+      "question_number": 68,
+      "status": "Correct",
+      "your_answer": "B. To exchange gases with the environment",
+      "correct_answer": "B. To exchange gases with the environment",
+      "explanation": "Stomata are microscopic leaf pores that open and close to allow carbon dioxide to enter and oxygen and water vapor to exit."
+    },
+    {
+      "question_number": 69,
+      "status": "Correct",
+      "your_answer": "B. Glucose",
+      "correct_answer": "B. Glucose",
+      "explanation": "Glycolysis is the splitting of a 6-carbon glucose molecule into two 3-carbon pyruvate molecules."
+    },
+    {
+      "question_number": 70,
+      "status": "Correct",
+      "your_answer": "A. Aerobic yields more ATP",
+      "correct_answer": "A. Aerobic yields more ATP",
+      "explanation": "Aerobic respiration fully breaks down glucose using oxygen, yielding around 30-36 ATP, whereas anaerobic respiration yields only 2 ATP."
+    },
+    {
+      "question_number": 71,
+      "status": "Incorrect",
+      "your_answer": "A. Oxygen concentration",
+      "correct_answer": "B. Carbon dioxide concentration",
+      "explanation": "You answered oxygen concentration, but oxygen is actually a product of photosynthesis, not a limiting factor for its rate. Carbon dioxide concentration, along with light intensity and temperature, serves as a primary environmental limiting factor for photosynthesis."
+    },
+    {
+      "question_number": 72,
+      "status": "Incorrect",
+      "your_answer": "A. Light energy",
+      "correct_answer": "B. ATP and NADPH",
+      "explanation": "You answered light energy. While light energy initiates the process in the light-dependent reactions, the Calvin cycle itself (light-independent reactions) runs directly on the chemical energy stored in ATP and NADPH."
+    },
+    {
+      "question_number": 73,
+      "status": "Incorrect",
+      "your_answer": "A. To fix carbon dioxide",
+      "correct_answer": "B. To absorb light energy",
+      "explanation": "You answered that chlorophyll fixes carbon dioxide. However, carbon dioxide fixation is handled by enzymes like RuBisCO in the stroma. Chlorophyll's main job is to absorb light energy to power the light-dependent reactions."
+    },
+    {
+      "question_number": 74,
+      "status": "Incorrect",
+      "your_answer": "A. Mitochondrial matrix",
+      "correct_answer": "C. Cytoplasm",
+      "explanation": "You answered the mitochondrial matrix. The mitochondrial matrix is where the Krebs cycle takes place. Glycolysis actually occurs in the cytoplasm (cytosol) of the cell before molecules enter the mitochondria."
+    },
+    {
+      "question_number": 75,
+      "status": "Incorrect",
+      "your_answer": "A. NADH",
+      "correct_answer": "D. Glucose",
+      "explanation": "You answered NADH. NADH is indeed produced in large amounts during the Krebs cycle (along with FADH2 and ATP). Glucose is a reactant that gets broken down *before* the Krebs cycle, so glucose is NOT a product of the Krebs cycle."
+    },
+    {
+      "question_number": 76,
+      "status": "Incorrect",
+      "your_answer": "B. Light-dependent reactions in mitochondrial matrix; Krebs cycle in thylakoids",
+      "correct_answer": "A. Calvin cycle in stroma; Glycolysis in cytoplasm",
+      "explanation": "Your answer confused the locations of photosynthesis and respiration. The Calvin cycle (part of photosynthesis) takes place in the fluid stroma of the chloroplast, while glycolysis (the first step of cellular respiration) occurs in the cytoplasm of the cell."
+    },
+    {
+      "question_number": 77,
+      "status": "Incorrect",
+      "your_answer": "A. The thylakoid membrane structure itself",
+      "correct_answer": "B. The enzymes controlling the Calvin cycle",
+      "explanation": "Extremely high temperatures primarily denature or disrupt the enzymes that control the Calvin cycle (light-independent reactions). While extreme heat can affect membranes, enzyme function is the direct and most sensitive target for temperature disruption in photosynthesis."
+    },
+    {
+      "question_number": 78,
+      "status": "Incorrect",
+      "your_answer": "A. Humans produce ethanol; yeast produces lactic acid",
+      "correct_answer": "B. Humans produce lactic acid; yeast produces ethanol and carbon dioxide",
+      "explanation": "You inverted the products of fermentation between humans and yeast. During anaerobic respiration, human muscle cells produce lactic acid, whereas yeast undergoes alcoholic fermentation to produce ethanol and carbon dioxide."
+    },
+    {
+      "question_number": 79,
+      "status": "Incorrect",
+      "your_answer": "A. NADH and FADH2",
+      "correct_answer": "C. ATP and NADPH",
+      "explanation": "NADH and FADH2 are electron carriers used in cellular respiration. In contrast, photosynthesis uses ATP and NADPH as the energy and electron carriers to link the light-dependent reactions to the light-independent reactions (Calvin cycle)."
+    },
+    {
+      "question_number": 80,
+      "status": "Incorrect",
+      "your_answer": "A. Glycolysis",
+      "correct_answer": "D. Oxidative phosphorylation",
+      "explanation": "Glycolysis only produces a net gain of 2 ATP. The vast majority of a cell's ATP yield during aerobic respiration is actually generated during the final stage, oxidative phosphorylation, via the electron transport chain and ATP synthase."
+    },
+    {
+      "question_number": 81,
+      "status": "Incorrect",
+      "your_answer": "A. They use completely different cellular compartments with no shared molecules",
+      "correct_answer": "B. Photosynthesis stores energy in glucose and releases oxygen, while aerobic respiration breaks down glucose to release energy, CO2, and water",
+      "explanation": "Photosynthesis and cellular respiration are complementary because the products of one (glucose and oxygen) serve as the reactants for the other, cycling matter and energy through ecosystems rather than simply being backward chemical reactions."
+    },
+    {
+      "question_number": 82,
+      "status": "Incorrect",
+      "your_answer": "A. It is split to release free energy and carbon dioxide",
+      "correct_answer": "B. It acts as the final electron acceptor and forms water",
+      "explanation": "In oxidative phosphorylation, oxygen does not split to make carbon dioxide; instead, oxygen acts as the final electron acceptor at the end of the electron transport chain, combining with electrons and hydrogen ions to form water."
+    },
+    {
+      "question_number": 83,
+      "status": "Incorrect",
+      "your_answer": "A. The rate of photosynthesis continues to increase exponentially",
+      "correct_answer": "B. The rate of photosynthesis plateaus because another factor is limiting",
+      "explanation": "When light intensity increases past a certain point, the rate of photosynthesis cannot keep rising indefinitely. It levels off (plateaus) because another environmental factor, such as carbon dioxide concentration or temperature, has become the limiting factor."
+    },
+    {
+      "question_number": 84,
+      "status": "Incorrect",
+      "your_answer": "A. Only photosynthesis",
+      "correct_answer": "D. Both photosynthesis and cellular respiration",
+      "explanation": "Both photosynthesis and cellular respiration are metabolic pathways driven by specialized enzymes and take place inside living organisms to convert and manage energy."
+    },
+    {
+      "question_number": 85,
+      "status": "Incorrect",
+      "your_answer": "A. Glucose is synthesized in the stroma",
+      "correct_answer": "B. Water is split, releasing oxygen as a by-product",
+      "explanation": "Photolysis (photo = light, lysis = splitting) is the process in the light-dependent reactions where light energy splits water molecules, generating electrons, hydrogen ions, and releasing oxygen gas as a by-product. Glucose synthesis occurs later in the Calvin cycle."
+    },
+    {
+      "question_number": 86,
+      "status": "Incorrect",
+      "your_answer": "A. Mitochondrial matrix -> Cytoplasm -> Thylakoid membrane",
+      "correct_answer": "B. Cytoplasm -> Mitochondrial matrix -> Inner mitochondrial membrane",
+      "explanation": "The correct sequence of aerobic respiration stages follows their physical locations in the cell: glycolysis happens first in the cytoplasm, the Krebs cycle occurs in the mitochondrial matrix, and oxidative phosphorylation takes place across the inner mitochondrial membrane."
+    },
+    {
+      "question_number": 87,
+      "status": "Incorrect",
+      "your_answer": "B. By storing unlimited supplies of oxygen in the stroma",
+      "correct_answer": "A. By utilizing stomata to exchange gases with the environment",
+      "explanation": "Leaves do not store unlimited oxygen. Instead, they use microscopic pores called stomata to take in carbon dioxide and release oxygen, facilitating the gas exchange needed for both photosynthesis and cellular respiration."
+    },
+    {
+      "question_number": 88,
+      "status": "Incorrect",
+      "your_answer": "B. A net gain of 36 ATP",
+      "correct_answer": "A. A net gain of 2 ATP",
+      "explanation": "Glycolysis is the initial splitting of glucose and yields a modest net gain of only 2 ATP. Higher ATP totals (like 36) are the result of the entire aerobic respiration process, including the Krebs cycle and oxidative phosphorylation."
+    },
+    {
+      "question_number": 89,
+      "status": "Incorrect",
+      "your_answer": "B. Plastic manufacturing and textiles",
+      "correct_answer": "A. Baking and brewing",
+      "explanation": "Yeast performs anaerobic respiration (alcoholic fermentation), producing carbon dioxide (which makes bread rise in baking) and ethanol (used in brewing beverages)."
+    },
+    {
+      "question_number": 90,
+      "status": "Incorrect",
+      "your_answer": "A. They act as the final electron acceptors on the inner mitochondrial membrane",
+      "correct_answer": "C. They supply electrons to the electron transport chain during oxidative phosphorylation",
+      "explanation": "Oxygen is the final electron acceptor. NADH and FADH2 act as electron carriers that shuttle high-energy electrons to the electron transport chain during oxidative phosphorylation."
+    },
+    {
+      "question_number": 91,
+      "status": "Incorrect",
+      "your_answer": "A. Oxygen concentration, chlorophyll size, and humidity",
+      "correct_answer": "B. Light intensity, carbon dioxide concentration, and temperature",
+      "explanation": "The classic limiting factors of photosynthesis taught in biology are light intensity, carbon dioxide concentration, and temperature, as these directly affect the speed of the light-dependent and Calvin cycle reactions."
+    },
+    {
+      "question_number": 92,
+      "status": "Incorrect",
+      "your_answer": "A. Lactic acid",
+      "correct_answer": "C. Carbon dioxide",
+      "explanation": "When yeast undergoes alcoholic fermentation (anaerobic respiration), it produces ethanol and carbon dioxide. Lactic acid is produced by animal muscles and certain bacteria, not yeast."
+    },
+    {
+      "question_number": 93,
+      "status": "Incorrect",
+      "your_answer": "A. C6H12O6 and 6 O2",
+      "correct_answer": "B. 6 CO2, 6 H2O, and light energy",
+      "explanation": "Glucose (C6H12O6) and oxygen are the products of photosynthesis, not the inputs. The required inputs (reactants) for photosynthesis are carbon dioxide, water, and light energy."
+    },
+    {
+      "question_number": 94,
+      "status": "Incorrect",
+      "your_answer": "A. Excessive exposure to light intensity during the day",
+      "correct_answer": "B. Vigorous exercise causing anaerobic respiration and lactic acid buildup",
+      "explanation": "Oxygen debt occurs in humans during vigorous exercise when the cardiovascular system cannot supply oxygen fast enough for aerobic respiration, forcing cells to switch to anaerobic respiration and accumulate lactic acid."
+    },
+    {
+      "question_number": 95,
+      "status": "Incorrect",
+      "your_answer": "A. Thylakoid membranes",
+      "correct_answer": "B. Stroma",
+      "explanation": "You selected the location for the light-dependent reactions. The light-independent reactions (Calvin cycle) take place in the stroma, which is the fluid-filled space surrounding the thylakoids inside the chloroplast."
+    },
+    {
+      "question_number": 96,
+      "status": "Incorrect",
+      "your_answer": "A. To convert light energy into chemical energy stored in glucose",
+      "correct_answer": "B. To release energy from glucose",
+      "explanation": "Converting light energy into glucose is the function of photosynthesis. Cellular respiration has the opposite primary function: to break down glucose and release usable chemical energy (ATP) for cellular work."
+    },
+    {
+      "question_number": 97,
+      "status": "Incorrect",
+      "your_answer": "A. Only water and glucose",
+      "correct_answer": "B. NADH, FADH2, and small amounts of ATP",
+      "explanation": "The Krebs cycle breaks down acetyl-CoA to release carbon dioxide and load up electron carriers (NADH and FADH2), while also producing a small amount of ATP. Water and glucose are not products of the Krebs cycle."
+    },
+    {
+      "question_number": 98,
+      "status": "Incorrect",
+      "your_answer": "A. Stroma",
+      "correct_answer": "C. Thylakoid membranes",
+      "explanation": "The stroma is where the light-independent reactions occur. The light-dependent reactions specifically take place within the thylakoid membranes, where chlorophyll captures light and water is split."
+    },
+    {
+      "question_number": 99,
+      "status": "Incorrect",
+      "your_answer": "A. Glycolysis",
+      "correct_answer": "B. Photolysis",
+      "explanation": "Glycolysis is the breakdown of glucose in cellular respiration. Photolysis is the specific photochemical process in chloroplasts where light energy splits water molecules during photosynthesis."
+    },
+    {
+      "question_number": 100,
+      "status": "Incorrect",
+      "your_answer": "B. Aerobic occurs without oxygen and yields less energy; anaerobic requires oxygen and yields more energy",
+      "correct_answer": "A. Aerobic requires oxygen and yields more energy; anaerobic occurs without oxygen and yields less energy",
+      "explanation": "Your answer swapped the definitions. Aerobic respiration requires oxygen and produces a large amount of ATP (high energy yield), whereas anaerobic respiration occurs without oxygen and produces very little ATP (low energy yield)."
+    }
+  ],
+  "overall_learning_report": {
+    "overall_performance": "The student completed a 100-question quiz covering photosynthesis and cellular respiration, achieving 70 correct answers and 30 incorrect answers for an accuracy rate of 70%. While the student demonstrated solid baseline knowledge on many foundational questions, consistency dropped significantly in the second half of the quiz when distinguishing between specific cellular locations, chemical reactants versus products, and contrasting metabolic pathways.",
+    "strengths": "The student correctly identified basic definitions and concepts such as the overall chemical equation for photosynthesis, the primary function of chlorophyll, the general definition of cellular respiration, the role of stomata in gas exchange, and basic fermentation products in yeast and human muscle cells.",
+    "weak_areas": "The student struggled significantly with distinguishing between specific cellular locations of metabolic stages (such as confusing the stroma and thylakoid membranes, or cytoplasm and mitochondrial matrix), identifying the correct inputs and outputs for photosynthesis and the Krebs cycle, recognizing limiting factors of photosynthesis, and recalling the specific roles of ATP and NADPH versus NADH and FADH2.",
+    "topics_to_revise": "Cellular locations of photosynthesis and aerobic respiration stages, limiting factors of photosynthesis, electron carriers and energy transfer molecules (ATP, NADPH, NADH, FADH2), and reactants versus products in metabolic equations.",
+    "study_recommendations": "Create a side-by-side comparison table mapping every stage of photosynthesis and aerobic respiration to its exact cellular compartment and products. Review the specific environmental limiting factors of photosynthesis and practice drawing out the inputs and outputs of the Calvin cycle and oxidative phosphorylation.",
+    "motivational_feedback": "Getting 70 out of 100 questions correct shows you have a good grasp of the big picture in cellular biology! The areas where you slipped up are common tricky details, such as mixing up locations and chemical carriers. With a focused review on those specific pathways, you can easily turn those missed questions into strengths. Keep up the great effort!",
+    "estimated_readiness_level": "Developing. The student understands general core concepts and vocabulary well, but needs targeted revision on detailed cellular compartments, chemical pathways, and specific limiting factors before being fully exam-ready."
+  }
+}

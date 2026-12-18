@@ -1,0 +1,11 @@
+Photosynthesis and Cellular Respiration - Lecture Notes
+
+Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy stored in glucose. It takes place mainly in the chloroplasts of plant cells. The overall equation is: 6 CO2 + 6 H2O + light energy -> C6H12O6 + 6 O2. Photosynthesis has two stages. The light-dependent reactions occur in the thylakoid membranes, where chlorophyll absorbs light, water is split (photolysis), oxygen is released as a by-product, and ATP and NADPH are produced. The light-independent reactions, also called the Calvin cycle, occur in the stroma and use ATP and NADPH to fix carbon dioxide into glucose.
+
+Limiting factors of photosynthesis include light intensity, carbon dioxide concentration and temperature. When light intensity increases, the rate of photosynthesis increases until another factor becomes limiting. Enzymes control the Calvin cycle, so extremely high temperatures can denature these enzymes and reduce the rate.
+
+Cellular respiration is the process by which cells release energy from glucose. Aerobic respiration requires oxygen and takes place in the cytoplasm and mitochondria. It has three main stages: glycolysis in the cytoplasm breaks glucose into pyruvate and produces a net gain of 2 ATP; the Krebs cycle (citric acid cycle) in the mitochondrial matrix produces NADH, FADH2 and small amounts of ATP; and oxidative phosphorylation on the inner mitochondrial membrane uses the electron transport chain to produce most of the ATP, with oxygen acting as the final electron acceptor and water being formed.
+
+Anaerobic respiration occurs without oxygen. In humans, pyruvate is converted to lactic acid during vigorous exercise, releasing a small amount of ATP and causing oxygen debt. In yeast, pyruvate is converted to ethanol and carbon dioxide during fermentation, which is used in baking and brewing.
+
+Photosynthesis and cellular respiration are complementary processes: photosynthesis stores energy in glucose and releases oxygen, while aerobic respiration breaks down glucose and releases energy, carbon dioxide and water. Both processes depend on enzyme activity and exchange gases with the environment through the stomata in leaves.
